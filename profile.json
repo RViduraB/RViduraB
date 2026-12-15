@@ -1,8 +1,8 @@
 {
   "version": 1,
   "login": "RViduraB",
-  "seed": "#5C2358",
-  "seedFromAvatar": false,
+  "seed": "#964431",
+  "seedFromAvatar": true,
   "scheme": "expressive",
   "motion": true,
   "iconFill": true,
@@ -31,11 +31,7 @@
       },
       {
         "icon": "work",
-        "label": "Open to Work (Remote / Onsite)"
-      },
-      {
-        "icon": "school",
-        "label": "Open University of Sri Lanka"
+        "label": "Open to Work (Remote / Onsite"
       }
     ]
   },
@@ -48,11 +44,7 @@
       },
       {
         "icon": "code",
-        "label": "Backend Focus"
-      },
-      {
-        "icon": "palette",
-        "label": "Data Driven"
+        "label": "Backend Focused"
       }
     ]
   },
@@ -67,8 +59,8 @@
             "label": "Python"
           },
           {
-            "icon": "brand:mysql",
-            "label": "My SQL"
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
           },
           {
             "icon": "brand:pandas",
@@ -79,12 +71,8 @@
             "label": "Numpy"
           },
           {
-            "icon": "brand:pydantic",
-            "label": "Pydantic"
-          },
-          {
-            "icon": "brand:postgresql",
-            "label": "PostgreSQL"
+            "icon": "brand:fastapi",
+            "label": "FastApi"
           }
         ]
       },
@@ -100,20 +88,41 @@
             "label": "GitHub"
           },
           {
-            "icon": "brand:deepseek",
-            "label": "DeepSeek"
+            "icon": "brand:pydantic",
+            "label": "Pydantic"
           },
           {
-            "icon": "brand:anaconda",
-            "label": "Conda"
+            "icon": "brand:streamlit",
+            "label": "Streamlit"
+          },
+          {
+            "icon": "brand:github",
+            "label": "Gemini , DeepSeek"
+          }
+        ]
+      },
+      {
+        "title": "AI Tools",
+        "items": [
+          {
+            "icon": "brand:github",
+            "label": "Gemini"
+          },
+          {
+            "icon": "brand:github",
+            "label": "DeepSeek"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "pinned",
-    "repos": [],
+    "source": "manual",
+    "repos": [
+      "oil_price_scrapper",
+      "D.I.R.E.C.T.-Smart-Decision-system",
+      "gitHub_stuff"
+    ],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -139,14 +148,10 @@
     "items": [
       {
         "icon": "brand:github",
-        "url": "https://https://github.com/RViduraB"
+        "url": "https://github.com/RViduraB"
       },
       {
-        "icon": "brand:gmail",
-        "url": "https://"
-      },
-      {
-        "icon": "brand:discord",
+        "icon": "brand:telegram",
         "url": "https://"
       }
     ],
@@ -168,7 +173,6 @@
         "url": "",
         "style": "tonal"
       }
-    ],
-    "card": true
+    ]
   }
 }
